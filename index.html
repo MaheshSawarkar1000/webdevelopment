@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahesh M. Sawarkar | Cloud & DevOps Engineer</title>
+  <meta name="description"
+    content="Portfolio of Mahesh M. Sawarkar, Cloud and DevOps Engineer with over 5 years of experience in AWS, Kubernetes, Terraform, CI/CD pipelines, and infrastructure automation.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark-theme">
+  <!-- Background Grid & Glow Effects -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-accent">&lt;</span>Mahesh M. Sawarkar<span class="logo-accent"> /&gt;</span>
+      </a>
+      <nav class="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-btn">Connect</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#certifications" class="mobile-link">Credentials</a>
+    <a href="#contact" class="mobile-link mobile-btn">Connect</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-indicator-dot"></span>
+            <span class="status-text">SYSTEM STATUS: ONLINE & DEPLOYED</span>
+          </div>
+          <h1 class="hero-title">Mahesh M. Sawarkar</h1>
+          <h2 class="hero-subtitle">I engineer <span class="typing-text" id="roles-typing">AWS Cloud
+              Infrastructures</span></h2>
+          <p class="hero-description">
+            Cloud & DevOps Specialist with 5+ years of experience in orchestrating resilient cloud services, automating
+            pipelines, containerizing workloads, and cutting infrastructure overhead.
+          </p>
+          <div class="hero-tags">
+            <span class="hero-tag"><i class="fa-brands fa-aws"></i> AWS Architect</span>
+            <span class="hero-tag"><i class="fa-solid fa-cubes"></i> Kubernetes</span>
+            <span class="hero-tag"><i class="fa-solid fa-code-branch"></i> GitOps & IaC</span>
+            <span class="hero-tag"><i class="fa-solid fa-gears"></i> CI/CD Pipelines</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span class="btn-text">View Infrastructures</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span class="btn-text">Establish Handshake</span>
+              <i class="fa-solid fa-terminal"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Terminal Widget -->
+        <div class="terminal-wrapper">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title">mahesh@devops-node-01:~</div>
+            <div class="terminal-action-icons">
+              <i class="fa-solid fa-window-minimize"></i>
+              <i class="fa-solid fa-window-maximize"></i>
+            </div>
+          </div>
+          <div class="terminal-body" id="terminal-screen">
+            <div class="terminal-line"><span class="prompt">mahesh@devops:~$</span> <span
+                class="typed-command">whoami</span></div>
+            <div class="terminal-output text-glow">
+              Cloud Engineer | AWS Specialist | DevOps Enthusiast.
+              Currently deployed at Swift Soft Infotech Services Pvt Ltd.
+            </div>
+            <div class="terminal-line"><span class="prompt">mahesh@devops:~$</span> <span
+                class="typed-command">./health_check.sh</span></div>
+            <div class="terminal-output">
+              <span class="text-success">[OK]</span> Uptime: 99.99%<br>
+              <span class="text-success">[OK]</span> AWS Architect Certification Active<br>
+              <span class="text-success">[OK]</span> Core Stack: AWS, Terraform, Kubernetes, Docker, Jenkins<br>
+              <span class="text-success">[OK]</span> Load Balancing & Security Groups Configured
+            </div>
+            <div class="terminal-line-active"><span class="prompt">mahesh@devops:~$</span> <span
+                id="terminal-cursor"></span></div>
+          </div>
+          <div class="terminal-controls">
+            <span class="controls-label">Interactive Commands:</span>
+            <div class="control-buttons">
+              <button class="cmd-btn" data-command="cat summary.md">cat summary.md</button>
+              <button class="cmd-btn" data-command="ls skills/">ls skills/</button>
+              <button class="cmd-btn" data-command="git status">git status</button>
+              <button class="cmd-btn" data-command="clear">clear</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Professional Profile</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-visual">
+            <div class="hud-ring-container">
+              <div class="hud-ring outer-ring"></div>
+              <div class="hud-ring inner-ring"></div>
+              <div class="avatar-wrapper">
+                <img src="assets/devops_avatar.png" alt="Mahesh M. Sawarkar Avatar" class="profile-avatar">
+              </div>
+            </div>
+          </div>
+          <div class="about-details">
+            <h3 class="about-sub">Solving Complex Infrastructure Challenges</h3>
+            <p class="about-text">
+              Over the last <strong>5+ years</strong>, I have worked as a dedicated DevOps and Cloud Engineer,
+              specializing in designing, implementing, and optimizing robust system architectures on AWS. I focus on
+              bridging the gap between developers and system infrastructure to deliver fault-tolerant, secure, and
+              cost-effective environments.
+            </p>
+            <p class="about-text">
+              My core capability lies in automating workflows using <strong>Infrastructure as Code (IaC)</strong> with
+              Terraform and Ansible, containerizing microservices via Docker & Kubernetes, and scaling operations with
+              highly efficient CI/CD pipelines.
+            </p>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-num">5+</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num">25%</div>
+                <div class="stat-label">Cost Optimization</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num">99.9%</div>
+                <div class="stat-label">Infra Uptime</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num">5</div>
+                <div class="stat-label">Major Architectures</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Work Experience</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">March 2020 – Till Date</div>
+            <div class="timeline-content card">
+              <div class="timeline-header-card">
+                <div>
+                  <h3 class="timeline-role">DevOps Engineer</h3>
+                  <h4 class="timeline-company">SWIFT SOFT INFOTECH SERVICES PVT LTD</h4>
+                </div>
+                <span class="timeline-badge">Active Deployment</span>
+              </div>
+              <p class="timeline-intro">
+                Leading the automation and management of high-availability cloud setups, orchestrating application
+                deployments, and establishing automated testing and continuous integration channels.
+              </p>
+
+              <div class="experience-accordion">
+                <div class="accordion-item active">
+                  <button class="accordion-header">
+                    <span><i class="fa-brands fa-aws accordion-icon"></i> AWS Infrastructure & Networking</span>
+                    <i class="fa-solid fa-chevron-down arrow"></i>
+                  </button>
+                  <div class="accordion-content">
+                    <ul>
+                      <li>Designed and implemented scalable cloud infrastructure on AWS using EC2, VPC, IAM, and Route
+                        53.</li>
+                      <li>Managed AWS networking components including VPCs, subnets, route tables, and NAT Gateways.
+                      </li>
+                      <li>Implemented secure access controls using IAM roles, policies, and multi-factor authentication
+                        (MFA).</li>
+                      <li>Managed storage services like S3, EBS, and EFS for reliable data storage.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <button class="accordion-header">
+                    <span><i class="fa-solid fa-gears accordion-icon"></i> Automation, CI/CD & IaC</span>
+                    <i class="fa-solid fa-chevron-down arrow"></i>
+                  </button>
+                  <div class="accordion-content">
+                    <ul>
+                      <li>Developed and maintained infrastructure-as-code (IaC) with Terraform for version-controlled
+                        environment provisioning.</li>
+                      <li>Configured and managed server environments using Ansible for efficient configuration
+                        management.</li>
+                      <li>Built and maintained CI/CD pipelines using Jenkins and GitLab for automated application
+                        testing and deployments.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <button class="accordion-header">
+                    <span><i class="fa-solid fa-cubes accordion-icon"></i> Containerization & Kubernetes</span>
+                    <i class="fa-solid fa-chevron-down arrow"></i>
+                  </button>
+                  <div class="accordion-content">
+                    <ul>
+                      <li>Containerized legacy applications using Docker to ensure portability and consistency across
+                        environments.</li>
+                      <li>Managed Kubernetes clusters for orchestration, scaling, auto-recovery, and deployment of
+                        containerized apps.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <button class="accordion-header">
+                    <span><i class="fa-solid fa-chart-line accordion-icon"></i> Optimization, Serverless &
+                      Monitoring</span>
+                    <i class="fa-solid fa-chevron-down arrow"></i>
+                  </button>
+                  <div class="accordion-content">
+                    <ul>
+                      <li>Monitored system performance and application health using AWS CloudWatch and custom logging
+                        solutions.</li>
+                      <li>Performed AWS cost optimization utilizing AWS Budgets, Reserved Instances, and S3 lifecycle
+                        policies, achieving significant savings.</li>
+                      <li>Implemented serverless solutions using AWS Lambda and API Gateway for microservices
+                        architectures.</li>
+                      <li>Configured Nginx and Apache web servers for application hosting and load balancing.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills & Technologies</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- Skill Filters -->
+        <div class="skills-filters">
+          <button class="filter-btn active" data-filter="all">All Tech</button>
+          <button class="filter-btn" data-filter="cloud">Cloud Platforms</button>
+          <button class="filter-btn" data-filter="devops">DevOps & Automation</button>
+          <button class="filter-btn" data-filter="scripting">Scripting & OS</button>
+          <button class="filter-btn" data-filter="networking">Networking & Web</button>
+          <button class="filter-btn" data-filter="monitoring">Monitoring & Tools</button>
+          <button class="filter-btn" data-filter="ai">AI & Other</button>
+        </div>
+
+        <div class="skills-grid" id="skills-container">
+          <!-- Cloud Platforms -->
+          <div class="skill-card" data-category="cloud">
+            <div class="skill-icon"><i class="fa-brands fa-aws"></i></div>
+            <h3 class="skill-name">AWS Cloud</h3>
+            <span class="skill-tag">EC2, VPC, S3, RDS, Route53, IAM</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="cloud">
+            <div class="skill-icon"><i class="fa-solid fa-expand"></i></div>
+            <h3 class="skill-name">Auto Scaling</h3>
+            <span class="skill-tag">Dynamic scaling, ALB link</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+
+          <!-- DevOps & Automation -->
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon"><i class="fa-brands fa-docker"></i></div>
+            <h3 class="skill-name">Docker</h3>
+            <span class="skill-tag">Containerization, Multi-stage builds</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 92%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon"><i class="fa-solid fa-dharmachakra"></i></div>
+            <h3 class="skill-name">Kubernetes</h3>
+            <span class="skill-tag">Orchestration, Pods, Deployments</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 88%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+            <h3 class="skill-name">Terraform</h3>
+            <span class="skill-tag">IaC, Cloud Provisioning, Modules</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon"><i class="fa-solid fa-sliders"></i></div>
+            <h3 class="skill-name">Ansible</h3>
+            <span class="skill-tag">Config Management, Playbooks</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon"><i class="fa-brands fa-jenkins"></i></div>
+            <h3 class="skill-name">Jenkins</h3>
+            <span class="skill-tag">CI/CD Pipelines, Build Automation</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 88%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+            <h3 class="skill-name">Git Version Control</h3>
+            <span class="skill-tag">GitHub, GitLab, Branching strategies</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 92%"></div>
+            </div>
+          </div>
+
+          <!-- Scripting & OS -->
+          <div class="skill-card" data-category="scripting">
+            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+            <h3 class="skill-name">Python</h3>
+            <span class="skill-tag">Automation scripts, Lambda functions</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 82%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="scripting">
+            <div class="skill-icon"><i class="fa-solid fa-terminal"></i></div>
+            <h3 class="skill-name">Bash Scripting</h3>
+            <span class="skill-tag">Linux automation, System tasks</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 88%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="scripting">
+            <div class="skill-icon"><i class="fa-solid fa-rectangle-list"></i></div>
+            <h3 class="skill-name">YAML / PowerShell</h3>
+            <span class="skill-tag">Pipeline configurations, scripting</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="scripting">
+            <div class="skill-icon"><i class="fa-brands fa-linux"></i></div>
+            <h3 class="skill-name">Linux Systems</h3>
+            <span class="skill-tag">Ubuntu, Debian, CentOS server admin</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+
+          <!-- Networking & Web -->
+          <div class="skill-card" data-category="networking">
+            <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <h3 class="skill-name">Web & Network</h3>
+            <span class="skill-tag">Nginx, Apache, Load Balancers</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="networking">
+            <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3 class="skill-name">VPN & DNS</h3>
+            <span class="skill-tag">Route 53, SSH, Secured Gateways</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 88%"></div>
+            </div>
+          </div>
+
+          <!-- Monitoring & Tools -->
+          <div class="skill-card" data-category="monitoring">
+            <div class="skill-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <h3 class="skill-name">AWS CloudWatch</h3>
+            <span class="skill-tag">Metrics, Alerts, Dashboard logs</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 88%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="monitoring">
+            <div class="skill-icon"><i class="fa-solid fa-chart-area"></i></div>
+            <h3 class="skill-name">Prometheus</h3>
+            <span class="skill-tag">System monitoring, logging configs</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 80%"></div>
+            </div>
+          </div>
+
+          <!-- AI & Other -->
+          <div class="skill-card" data-category="ai">
+            <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3 class="skill-name">AI Productivity</h3>
+            <span class="skill-tag">Copilot, ChatGPT, Claude, Gemini</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="skill-card" data-category="ai">
+            <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3 class="skill-name">Development Tools</h3>
+            <span class="skill-tag">VS Code, Git Bash, terminal consoles</span>
+            <div class="skill-progress">
+              <div class="skill-progress-bar" style="width: 95%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Architectural Deployments</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-list">
+          <!-- Project 1 -->
+          <div class="project-item card">
+            <div class="project-info">
+              <span class="project-number">Deployment #01</span>
+              <h3 class="project-title">3-Tier Architecture Deployment on AWS</h3>
+              <p class="project-desc">
+                Designed and deployed a highly secure and scalable 3-tier architecture. Outfitted with customized
+                subnets across multiple availability zones and managed by automated Ansible configuration runs.
+              </p>
+              <div class="project-bullets">
+                <span><i class="fa-solid fa-circle-check"></i> Designed secure multi-AZ subnets, NAT Gateway routing,
+                  and isolated security groups.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Provisioned full AWS infra via Terraform, keeping
+                  configurations modular.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Automated database setup and load-balancer
+                  policies.</span>
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">AWS EC2</span>
+                <span class="tech-tag">AWS RDS</span>
+                <span class="tech-tag">S3</span>
+                <span class="tech-tag">VPC</span>
+                <span class="tech-tag">Ansible</span>
+                <span class="tech-tag">Terraform</span>
+                <span class="tech-tag">ALB</span>
+              </div>
+            </div>
+
+            <!-- Architecture Visualizer (Pure CSS & SVG) -->
+            <div class="project-visualization">
+              <div class="viz-container">
+                <div class="viz-header">Architecture: AWS 3-Tier</div>
+                <div class="viz-canvas">
+                  <!-- Flow Nodes -->
+                  <div class="viz-node active-pulse" id="p1-user">
+                    <i class="fa-solid fa-user"></i>
+                    <span>User</span>
+                  </div>
+
+                  <div class="viz-connection c1">
+                    <div class="data-pulse"></div>
+                  </div>
+
+                  <div class="viz-node" id="p1-alb">
+                    <i class="fa-solid fa-circle-nodes"></i>
+                    <span>ALB</span>
+                  </div>
+
+                  <div class="viz-connection c2">
+                    <div class="data-pulse"></div>
+                  </div>
+
+                  <div class="viz-sub-cluster">
+                    <div class="viz-node" id="p1-web">
+                      <i class="fa-solid fa-server"></i>
+                      <span>App Tier (EC2)</span>
+                    </div>
+                    <div class="viz-connection c3">
+                      <div class="data-pulse"></div>
+                    </div>
+                    <div class="viz-node" id="p1-db">
+                      <i class="fa-solid fa-database"></i>
+                      <span>DB Tier (RDS)</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="viz-caption">Simulation: Dynamic Load Balancing Active</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-item card reverse">
+            <div class="project-info">
+              <span class="project-number">Deployment #02</span>
+              <h3 class="project-title">CI/CD Pipeline for AWS-Based Application</h3>
+              <p class="project-desc">
+                Created a robust Continuous Integration & Continuous Deployment pipeline utilizing Jenkins and GitHub.
+                Automated the packaging and rolling updates of code releases on scalable EC2 systems.
+              </p>
+              <div class="project-bullets">
+                <span><i class="fa-solid fa-circle-check"></i> Programmed Jenkins pipelines triggering on GitHub webhook
+                  events.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Integrated Amazon S3 for safe and versioned artifact
+                  storage.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Configured CloudWatch to monitor deployment health and
+                  trigger rollbacks.</span>
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">Jenkins</span>
+                <span class="tech-tag">GitHub</span>
+                <span class="tech-tag">AWS EC2</span>
+                <span class="tech-tag">Amazon S3</span>
+                <span class="tech-tag">CloudWatch</span>
+                <span class="tech-tag">Ansible</span>
+              </div>
+            </div>
+
+            <div class="project-visualization">
+              <div class="viz-container">
+                <div class="viz-header">Pipeline: Code to Cloud</div>
+                <div class="viz-canvas pipeline-flow">
+                  <div class="viz-node" id="p2-git">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                  </div>
+
+                  <div class="viz-connection c4">
+                    <div class="data-pulse"></div>
+                  </div>
+
+                  <div class="viz-node active-pulse" id="p2-jenkins">
+                    <i class="fa-brands fa-jenkins"></i>
+                    <span>Jenkins</span>
+                  </div>
+
+                  <div class="viz-connection c5">
+                    <div class="data-pulse"></div>
+                  </div>
+
+                  <div class="viz-node" id="p2-s3">
+                    <i class="fa-solid fa-box-open"></i>
+                    <span>S3 Artifact</span>
+                  </div>
+
+                  <div class="viz-connection c6">
+                    <div class="data-pulse"></div>
+                  </div>
+
+                  <div class="viz-node" id="p2-ec2">
+                    <i class="fa-solid fa-cloud"></i>
+                    <span>AWS EC2</span>
+                  </div>
+                </div>
+                <div class="viz-caption">Simulation: Automation Build & Deploy Cycle</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-item card">
+            <div class="project-info">
+              <span class="project-number">Deployment #03</span>
+              <h3 class="project-title">AWS Cost Optimization & Monitoring</h3>
+              <p class="project-desc">
+                Conducted deep-dive reviews of infrastructure overhead, implementing cost-saving features across
+                compute, network, and storage, while safeguarding high performance.
+              </p>
+              <div class="project-bullets">
+                <span><i class="fa-solid fa-circle-check"></i> Reduced monthly AWS expenditures by 25% via Reserved
+                  Instances and S3 Lifecycle rules.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Established CloudWatch alerts and custom logging filters
+                  to identify idle nodes.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Standardized project tag enforcement utilizing AWS
+                  Budgets.</span>
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">AWS Budgets</span>
+                <span class="tech-tag">CloudWatch</span>
+                <span class="tech-tag">S3 Lifecycle</span>
+                <span class="tech-tag">Cost Explorer</span>
+                <span class="tech-tag">EC2 (RI)</span>
+              </div>
+            </div>
+
+            <div class="project-visualization">
+              <div class="viz-container">
+                <div class="viz-header">Cost & Metric Dashboard</div>
+                <div class="viz-canvas cost-chart">
+                  <!-- Custom CSS bar graph showing simulated cost reduction -->
+                  <div class="cost-bar-group">
+                    <div class="cost-bar before" style="height: 80%;"><span>$10k</span></div>
+                    <div class="cost-label">Before</div>
+                  </div>
+                  <div class="cost-arrow"><i class="fa-solid fa-circle-arrow-right text-accent"></i><br><span
+                      class="saving-txt">-25%</span></div>
+                  <div class="cost-bar-group">
+                    <div class="cost-bar after" style="height: 60%;"><span>$7.5k</span></div>
+                    <div class="cost-label">After Optimization</div>
+                  </div>
+                </div>
+                <div class="viz-caption">System telemetry saving visualization active</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-item card reverse">
+            <div class="project-info">
+              <span class="project-number">Deployment #04</span>
+              <h3 class="project-title">Serverless Application using AWS Lambda & API Gateway</h3>
+              <p class="project-desc">
+                Constructed high-speed, cost-efficient serverless interfaces that auto-scale instantly, eliminating the
+                management overhead of operating-system-level instances.
+              </p>
+              <div class="project-bullets">
+                <span><i class="fa-solid fa-circle-check"></i> Implemented API Gateway CORS permissions and route
+                  integrations.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Authored optimized Python and Bash Lambda execution
+                  logic.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Integrated DynamoDB and IAM permission schemas for
+                  secured storage.</span>
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">AWS Lambda</span>
+                <span class="tech-tag">API Gateway</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">IAM Roles</span>
+                <span class="tech-tag">CloudWatch</span>
+              </div>
+            </div>
+
+            <div class="project-visualization">
+              <div class="viz-container">
+                <div class="viz-header">Architecture: Serverless API</div>
+                <div class="viz-canvas serverless-flow">
+                  <div class="viz-node" id="p4-client">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <span>Client</span>
+                  </div>
+                  <div class="viz-connection c1">
+                    <div class="data-pulse"></div>
+                  </div>
+                  <div class="viz-node" id="p4-gateway">
+                    <i class="fa-solid fa-door-open"></i>
+                    <span>API Gateway</span>
+                  </div>
+                  <div class="viz-connection c2">
+                    <div class="data-pulse"></div>
+                  </div>
+                  <div class="viz-node active-pulse" id="p4-lambda">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Lambda (Fn)</span>
+                  </div>
+                </div>
+                <div class="viz-caption">Simulation: On-Demand Execution Scale-to-Zero</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-item card">
+            <div class="project-info">
+              <span class="project-number">Deployment #05</span>
+              <h3 class="project-title">Multi-Region Disaster Recovery Setup on AWS</h3>
+              <p class="project-desc">
+                Engineered a bulletproof business continuity setup supporting real-time data replication and rapid DNS
+                recovery protocols across multi-continental zones.
+              </p>
+              <div class="project-bullets">
+                <span><i class="fa-solid fa-circle-check"></i> Configured Route 53 DNS routing rules with automated
+                  active-passive health monitoring.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Designed cross-region S3 bucket replication
+                  streams.</span>
+                <span><i class="fa-solid fa-circle-check"></i> Automated database (RDS) backups and failover replication
+                  loops.</span>
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">Route 53</span>
+                <span class="tech-tag">AWS RDS</span>
+                <span class="tech-tag">Cross-Region S3</span>
+                <span class="tech-tag">VPC Peering</span>
+                <span class="tech-tag">CloudWatch Alerts</span>
+              </div>
+            </div>
+
+            <div class="project-visualization">
+              <div class="viz-container">
+                <div class="viz-header">Disaster Recovery (DR) Loop</div>
+                <div class="viz-canvas dr-flow">
+                  <div class="dr-region">
+                    <span class="region-title">us-east-1 (Active)</span>
+                    <div class="viz-node primary-node"><i class="fa-solid fa-server"></i><span>Primary</span></div>
+                  </div>
+                  <div class="dr-sync-line">
+                    <div class="sync-indicator"><i class="fa-solid fa-rotate"></i> Syncing</div>
+                  </div>
+                  <div class="dr-region standby">
+                    <span class="region-title">us-west-2 (Standby)</span>
+                    <div class="viz-node backup-node"><i class="fa-solid fa-shield-halved"></i><span>DR Node</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="viz-caption">Simulation: Real-Time S3 & RDS Replication</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qualifications & Certifications -->
+    <section class="certifications" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Credentials & Education</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="credentials-grid">
+          <!-- AWS Solutions Architect -->
+          <div class="credential-card">
+            <div class="cred-glow"></div>
+            <div class="cred-icon"><i class="fa-brands fa-aws text-aws"></i></div>
+            <h3 class="cred-title">AWS Solutions Architect</h3>
+            <p class="cred-org">Amazon Web Services</p>
+            <p class="cred-desc">Proven capability to design robust, scalable, and secure cloud applications using AWS
+              services.</p>
+            <span class="cred-badge">Active</span>
+          </div>
+
+          <!-- Linux Essentials -->
+          <div class="credential-card">
+            <div class="cred-glow"></div>
+            <div class="cred-icon"><i class="fa-brands fa-linux text-linux"></i></div>
+            <h3 class="cred-title">Linux Essentials</h3>
+            <p class="cred-org">DevOps Fundamentals</p>
+            <p class="cred-desc">Command line mastery, shell automation scripts, user permissions, and basic networking
+              operations.</p>
+            <span class="cred-badge">Active</span>
+          </div>
+
+          <!-- Chat-GPT Advanced Certified -->
+          <div class="credential-card">
+            <div class="cred-glow"></div>
+            <div class="cred-icon"><i class="fa-solid fa-brain text-brain"></i></div>
+            <h3 class="cred-title">Chat-GPT Advanced Certified</h3>
+            <p class="cred-org">AI Prompt Engineering</p>
+            <p class="cred-desc">Integration of Large Language Models (LLMs) into workflows for code generation and
+              infrastructure planning.</p>
+            <span class="cred-badge">Active</span>
+          </div>
+
+          <!-- Education -->
+          <div class="credential-card education-card">
+            <div class="cred-glow"></div>
+            <div class="cred-icon"><i class="fa-solid fa-graduation-cap text-edu"></i></div>
+            <h3 class="cred-title">BTech in CSC</h3>
+            <p class="cred-org">Computer Science Engineering</p>
+            <p class="cred-date">Class of 2014</p>
+            <p class="cred-desc">Core coursework in algorithms, computer networks, database systems, and operating
+              systems.</p>
+            <span class="cred-badge edu-badge">Completed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Establish Connection</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="contact-wrapper card">
+          <div class="contact-info-panel">
+            <h3 class="contact-panel-title">System Handshake</h3>
+            <p class="contact-panel-desc">
+              Initialize a websocket, drop an email, or make a direct telecom connection. I am always open to discussing
+              cloud architecture designs, automated systems, and DevOps engineering opportunities.
+            </p>
+            <div class="contact-methods">
+              <div class="method-item">
+                <i class="fa-solid fa-envelope method-icon"></i>
+                <div class="method-details">
+                  <span class="method-label">Email</span>
+                  <a href="mailto:maheshsawarkar8484@gmail.com" class="method-value"
+                    id="email-link">maheshsawarkar8484@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="maheshsawarkar8484@gmail.com" aria-label="Copy Email">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="method-item">
+                <i class="fa-solid fa-phone method-icon"></i>
+                <div class="method-details">
+                  <span class="method-label">Mobile Connection</span>
+                  <a href="tel:8888555009" class="method-value">+91 88885 55009</a>
+                </div>
+                <button class="copy-btn" data-copy="8888555009" aria-label="Copy Phone Number">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="method-item">
+                <i class="fa-solid fa-location-dot method-icon"></i>
+                <div class="method-details">
+                  <span class="method-label">Current Deployment Node</span>
+                  <span class="method-value">Hyderabad, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="system-status">
+              <div class="live-dot-container">
+                <span class="live-pulse"></span>
+                <span class="live-dot"></span>
+              </div>
+              <span class="system-status-text">Network Health: Healthy | Load Average: 0.12</span>
+            </div>
+          </div>
+
+          <div class="contact-form-panel">
+            <h3 class="contact-panel-title">Transmit Payload</h3>
+            <form id="payload-form" class="payload-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Origin Sender Name</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-user input-icon"></i>
+                    <input type="text" id="form-name" placeholder="John Doe" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Sender Email</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                  </div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-subject">Payload Header (Subject)</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-tags input-icon"></i>
+                  <input type="text" id="form-subject" placeholder="Infrastructure Consultation / Job Offer" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-message">Payload Bytes (Message Body)</label>
+                <textarea id="form-message" rows="5" placeholder="System logs, project details, or greetings go here..."
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span class="btn-text">Deploy Message</span>
+                <span class="btn-spinner hidden"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                <i class="fa-solid fa-paper-plane submit-icon"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Mahesh M. Sawarkar. Engineered with HTML, CSS, and JS. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification System -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
